@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Generated artifacts
+data/arrl/
+data/synth/
+results/*
+!results/.keep
+diffs/*
+!diffs/.keep
